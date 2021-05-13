@@ -11,3 +11,10 @@
 # Plan
 * Log time for myself to alert if missed pland time
 * Reminder could be on Monday to check
+
+
+# Next week goals
+* 5 hours
+* Finish udemy
+* Be able to represent Grochary item
+* Question about some functions to Osama to get the bigger picture
