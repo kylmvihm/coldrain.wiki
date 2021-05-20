@@ -14,7 +14,7 @@
 
 
 # Next week goals
-* 5 hours
-* Finish udemy
+* 7 hours
+* Revisit udemy and try to achieve 50%
 * Be able to represent Grochary item
 * Question about some functions to Osama to get the bigger picture
